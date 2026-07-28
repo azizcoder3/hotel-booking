@@ -9,7 +9,7 @@ export default function CurrencySwitcher() {
     <select
       value={currency}
       onChange={(e) => setCurrency(e.target.value as Currency)}
-      className="bg-transparent border border-gray-200 rounded-md text-xs font-medium py-1 px-2 text-gray-700 focus:outline-none focus:ring-1 focus:ring-indigo-500 cursor-pointer"
+      className="bg-transparent border border-gray-200 rounded-md text-xs font-medium py-1 px-2 text-gray-700 focus:outline-none focus:ring-1 focus:ring-[#0D2B55] cursor-pointer"
     >
       <option value="EUR">EUR (€)</option>
       <option value="USD">USD ($)</option>

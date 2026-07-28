@@ -51,7 +51,7 @@ export default async function DashboardPage() {
           <div>
             <h1 className="text-3xl font-bold text-gray-900">Mon Espace</h1>
             <p className="text-gray-500 mt-1">
-              Bonjour, <span className="font-semibold text-indigo-600">{profile?.full_name || user.email}</span>
+              Bonjour, <span className="font-semibold text-[#0D2B55]">{profile?.full_name || user.email}</span>
             </p>
           </div>
           
@@ -71,7 +71,7 @@ export default async function DashboardPage() {
             <div className="text-center py-16 bg-white rounded-2xl shadow-sm border border-gray-100">
               <Calendar className="h-12 w-12 text-gray-300 mx-auto mb-4" />
               <p className="text-gray-500 mb-6">Vous n&apos;avez aucune réservation pour le moment.</p>
-              <Link href="/rooms" className="px-6 py-3 bg-indigo-600 text-white rounded-lg hover:bg-indigo-500 font-medium">
+              <Link href="/rooms" className="px-6 py-3 bg-[#C9973A] text-white rounded-lg hover:bg-[#B28634] font-medium">
                 Explorer nos chambres
               </Link>
             </div>
@@ -125,7 +125,7 @@ export default async function DashboardPage() {
                           {booking.status !== 'cancelled' && (
                               <span className={`px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider flex items-center gap-1 ${
                                   booking.payment_status === 'paid' 
-                                      ? 'bg-indigo-100 text-indigo-700 border border-indigo-200' 
+                                      ? 'bg-[#0D2B55]/10 text-[#0D2B55] border border-[#0D2B55]/20' 
                                       : 'bg-orange-50 text-orange-700 border border-orange-200'
                               }`}>
                                   {booking.payment_status === 'paid' ? (
@@ -141,15 +141,15 @@ export default async function DashboardPage() {
 
                       <div className="text-gray-500 text-sm space-y-2 mt-4">
                         <div className="flex items-center gap-2">
-                          <Calendar className="h-4 w-4 text-indigo-500" />
+                          <Calendar className="h-4 w-4 text-[#0D2B55]" />
                           <span>Du {formatDate(booking.start_date)} au {formatDate(booking.end_date)}</span>
                         </div>
                         <div className="flex items-center gap-2">
-                          <MapPin className="h-4 w-4 text-indigo-500" />
-                          <span>LuxeHotel, Miami</span>
+                          <MapPin className="h-4 w-4 text-[#0D2B55]" />
+                          <span>Hôtel Brazzaville, Brazzaville</span>
                         </div>
                         <div className="flex items-center gap-2">
-                          <Clock className="h-4 w-4 text-indigo-500" />
+                          <Clock className="h-4 w-4 text-[#0D2B55]" />
                           <span>Check-in: 15h00</span>
                         </div>
                       </div>
@@ -162,7 +162,7 @@ export default async function DashboardPage() {
                       </div>
                       
                       {booking.rooms && (
-                        <Link href={`/rooms/${booking.rooms.slug}`} className="text-indigo-600 font-medium hover:underline text-sm">
+                        <Link href={`/rooms/${booking.rooms.slug}`} className="text-[#0D2B55] font-medium hover:underline text-sm">
                           Revoir la chambre
                         </Link>
                       )}

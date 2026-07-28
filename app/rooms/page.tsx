@@ -5,7 +5,7 @@ import { CalendarX } from 'lucide-react'
 import PackagesSection from "@/components/home/PackagesSection"
 
 export const metadata = {
-  title: 'Nos Chambres - LuxeHotel',
+  title: 'Nos Chambres - Hôtel Brazzaville',
   description: 'Découvrez nos suites et chambres de luxe.',
 }
 

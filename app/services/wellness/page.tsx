@@ -6,7 +6,7 @@ import DetailCarousel from '@/components/services/DetailCarousel' // <--- IMPORT
 import OtherServices from '@/components/services/OtherServices' // <--- IMPORT 2
 
 export const metadata = {
-  title: 'Spa & Bien-être - LuxeHotel',
+  title: 'Spa & Bien-être - Hôtel Brazzaville',
   description: 'Détente absolue dans notre spa de luxe.',
 }
 
@@ -44,25 +44,25 @@ export default function WellnessPage() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="p-6 bg-indigo-50 rounded-2xl text-center">
-            <Droplets className="h-10 w-10 text-indigo-600 mx-auto mb-4" />
+          <div className="p-6 bg-[#0D2B55]/10 rounded-2xl text-center">
+            <Droplets className="h-10 w-10 text-[#0D2B55] mx-auto mb-4" />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Hammam & Sauna</h3>
             <p className="text-gray-600">Détoxifiez votre corps grâce à nos installations traditionnelles.</p>
           </div>
-          <div className="p-6 bg-indigo-50 rounded-2xl text-center">
-            <Heart className="h-10 w-10 text-indigo-600 mx-auto mb-4" />
+          <div className="p-6 bg-[#0D2B55]/10 rounded-2xl text-center">
+            <Heart className="h-10 w-10 text-[#0D2B55] mx-auto mb-4" />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Massages</h3>
             <p className="text-gray-600">Des soins sur-mesure : suédois, pierres chaudes ou ayurvédique.</p>
           </div>
-          <div className="p-6 bg-indigo-50 rounded-2xl text-center">
-            <Sparkles className="h-10 w-10 text-indigo-600 mx-auto mb-4" />
+          <div className="p-6 bg-[#0D2B55]/10 rounded-2xl text-center">
+            <Sparkles className="h-10 w-10 text-[#0D2B55] mx-auto mb-4" />
             <h3 className="text-xl font-bold text-gray-900 mb-2">Soins Visage</h3>
             <p className="text-gray-600">Des produits bio haut de gamme pour un éclat naturel.</p>
           </div>
         </div>
 
         <div className="text-center mt-12">
-          <Link href="/contact" className="inline-block bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-indigo-500 transition-colors">
+          <Link href="/contact" className="inline-block bg-[#C9973A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#B28634] transition-colors">
             Réserver un soin
           </Link>
         </div>

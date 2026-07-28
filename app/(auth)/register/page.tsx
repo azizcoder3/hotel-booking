@@ -10,7 +10,7 @@ export default function RegisterPage() {
             Créer un compte
           </h2>
           <p className="mt-2 text-sm text-gray-600">
-            Rejoignez LuxeHotel pour gérer vos réservations
+            Rejoignez Hôtel Brazzaville pour gérer vos réservations
           </p>
         </div>
         
@@ -28,7 +28,7 @@ export default function RegisterPage() {
                   name="fullName"
                   type="text"
                   required
-                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-[#0D2B55] focus:outline-none focus:ring-[#0D2B55] sm:text-sm"
                   placeholder="Jean Dupont"
                 />
               </div>
@@ -46,7 +46,7 @@ export default function RegisterPage() {
                   type="email"
                   autoComplete="email"
                   required
-                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-[#0D2B55] focus:outline-none focus:ring-[#0D2B55] sm:text-sm"
                   placeholder="jean@exemple.com"
                 />
               </div>
@@ -63,7 +63,7 @@ export default function RegisterPage() {
                   name="phone"
                   type="tel"
                   required
-                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-[#0D2B55] focus:outline-none focus:ring-[#0D2B55] sm:text-sm"
                   placeholder="+33 6 12 34 56 78"
                 />
               </div>
@@ -81,7 +81,7 @@ export default function RegisterPage() {
                   type="password"
                   required
                   minLength={6}
-                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-indigo-500 focus:outline-none focus:ring-indigo-500 sm:text-sm"
+                  className="block w-full rounded-md border border-gray-300 px-3 py-2 shadow-sm focus:border-[#0D2B55] focus:outline-none focus:ring-[#0D2B55] sm:text-sm"
                   placeholder="••••••••"
                 />
               </div>
@@ -92,7 +92,7 @@ export default function RegisterPage() {
           <div>
             <button
               type="submit"
-              className="group relative flex w-full justify-center rounded-md bg-indigo-600 px-3 py-2 text-sm font-semibold text-white hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 shadow-md transition-all"
+              className="group relative flex w-full justify-center rounded-md bg-[#C9973A] px-3 py-2 text-sm font-semibold text-white hover:bg-[#B28634] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0D2B55] shadow-md transition-all"
             >
               S&apos;inscrire
             </button>
@@ -102,7 +102,7 @@ export default function RegisterPage() {
         <div className="text-center mt-4">
             <p className="text-sm text-gray-600">
                 Déjà un compte ?{' '}
-                <Link href="/login" className="font-medium text-indigo-600 hover:text-indigo-500">
+                <Link href="/login" className="font-medium text-[#0D2B55] hover:text-[#C9973A]">
                     Se connecter
                 </Link>
             </p>

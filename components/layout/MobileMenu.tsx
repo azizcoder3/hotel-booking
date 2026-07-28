@@ -79,7 +79,7 @@ export default function MobileMenu({ user, isAdmin }: MobileMenuProps) {
                 <Link 
                   href={isAdmin ? "/admin" : "/dashboard"}
                   onClick={toggleMenu}
-                  className="flex items-center gap-2 text-indigo-600 font-semibold"
+                  className="flex items-center gap-2 text-[#0D2B55] font-semibold"
                 >
                   <UserIcon className="h-5 w-5" /> {/* Utilisation de l'icône renommée */}
                   {isAdmin ? "Espace Admin" : "Mon Compte"}
@@ -95,14 +95,14 @@ export default function MobileMenu({ user, isAdmin }: MobileMenuProps) {
                 <Link 
                     href="/login" 
                     onClick={toggleMenu}
-                    className="w-full text-center py-2 border border-indigo-600 text-indigo-600 rounded-lg font-medium"
+                    className="w-full text-center py-2 border border-[#0D2B55] text-[#0D2B55] rounded-lg font-medium"
                 >
                     Se connecter
                 </Link>
                 <Link 
                     href="/rooms" 
                     onClick={toggleMenu}
-                    className="w-full text-center py-2 bg-indigo-600 text-white rounded-lg font-medium shadow-md"
+                    className="w-full text-center py-2 bg-[#C9973A] text-white rounded-lg font-medium shadow-md"
                 >
                     Réserver
                 </Link>

@@ -68,7 +68,7 @@ export default function RoomGallery({ images }: RoomGalleryProps) {
               key={idx}
               onClick={() => setCurrentIndex(idx)}
               className={`relative h-20 w-28 shrink-0 overflow-hidden rounded-lg border-2 transition-all ${
-                idx === currentIndex ? 'border-indigo-600 ring-2 ring-indigo-100' : 'border-transparent opacity-70 hover:opacity-100'
+                idx === currentIndex ? 'border-[#0D2B55] ring-2 ring-[#0D2B55]' : 'border-transparent opacity-70 hover:opacity-100'
               }`}
             >
               <Image

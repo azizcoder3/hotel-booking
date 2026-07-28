@@ -111,7 +111,7 @@ export default function BookingForm({
               minDate={new Date()}
               locale={fr}
               dateFormat="dd/MM/yyyy"
-              className="w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-indigo-500 focus:ring-indigo-500"
+              className="w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-[#0D2B55] focus:ring-[#0D2B55]"
             />
           </div>
           <div className="flex flex-col">
@@ -125,7 +125,7 @@ export default function BookingForm({
               minDate={startDate ? addDays(startDate, 1) : new Date()}
               locale={fr}
               dateFormat="dd/MM/yyyy"
-              className="w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-indigo-500 focus:ring-indigo-500"
+              className="w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-[#0D2B55] focus:ring-[#0D2B55]"
             />
           </div>
         </div>
@@ -137,7 +137,7 @@ export default function BookingForm({
              <select 
                 value={adults}
                 onChange={(e) => setAdults(Number(e.target.value))}
-                className="block w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-indigo-500 focus:ring-indigo-500"
+                className="block w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-[#0D2B55] focus:ring-[#0D2B55]"
              >
                {[1,2,3,4,5].map(n => <option key={n} value={n}>{n}</option>)}
              </select>
@@ -147,7 +147,7 @@ export default function BookingForm({
              <select 
                 value={children}
                 onChange={(e) => setChildren(Number(e.target.value))}
-                className="block w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-indigo-500 focus:ring-indigo-500"
+                className="block w-full rounded-lg border-gray-300 py-2 px-3 text-sm focus:border-[#0D2B55] focus:ring-[#0D2B55]"
              >
                {[0,1,2,3,4].map(n => <option key={n} value={n}>{n}</option>)}
              </select>
@@ -175,7 +175,7 @@ export default function BookingForm({
       <button 
         onClick={handleSubmit}
         disabled={isSubmitting || nights <= 0}
-        className="mt-6 w-full rounded-lg bg-indigo-600 py-3 font-semibold text-white hover:bg-indigo-500 disabled:bg-gray-300 disabled:cursor-not-allowed shadow-md hover:shadow-lg transform active:scale-95 transition-all"
+        className="mt-6 w-full rounded-lg bg-[#C9973A] py-3 font-semibold text-white hover:bg-[#B28634] disabled:bg-gray-300 disabled:cursor-not-allowed shadow-md hover:shadow-lg transform active:scale-95 transition-all"
       >
         {isSubmitting ? 'Traitement...' : 'Réserver maintenant'}
       </button>

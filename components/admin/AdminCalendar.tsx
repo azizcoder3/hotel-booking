@@ -66,7 +66,7 @@ export default function AdminCalendar({ bookings }: { bookings: BookingInput[] }
   })
 
   const eventPropGetter = (event: BookingEvent) => {
-    let backgroundColor = '#4f46e5' // Indigo
+    let backgroundColor = '#0D2B55' // #0D2B55
     if (event.status === 'cancelled') backgroundColor = '#ef4444' // Rouge
     if (event.status === 'pending') backgroundColor = '#eab308' // Jaune
     return { style: { 
@@ -171,7 +171,7 @@ export default function AdminCalendar({ bookings }: { bookings: BookingInput[] }
 
 //   // 2. Personnalisation de l'apparence des événements (couleurs)
 //   const eventPropGetter = (event: BookingEvent) => {
-//     let backgroundColor = '#4f46e5' // Indigo (défaut)
+//     let backgroundColor = '#0D2B55' // #0D2B55 (défaut)
 
 //     if (event.status === 'cancelled') backgroundColor = '#ef4444' // Rouge
 //     if (event.status === 'pending') backgroundColor = '#eab308' // Jaune

@@ -62,8 +62,8 @@ export default function ReviewsSection({ roomId, reviews }: ReviewsSectionProps)
            <p className="text-gray-500 text-sm mt-1">Ce que nos clients pensent de ce logement</p>
         </div>
         <div className="text-right">
-           <div className="text-3xl font-bold text-indigo-600 flex items-center gap-2 justify-end">
-             {averageRating} <Star className="h-6 w-6 fill-indigo-600 text-indigo-600" />
+           <div className="text-3xl font-bold text-[#0D2B55] flex items-center gap-2 justify-end">
+             {averageRating} <Star className="h-6 w-6 text-[#0D2B55]" />
            </div>
            <p className="text-sm text-gray-400">{reviews.length} avis vérifiés</p>
         </div>
@@ -82,7 +82,7 @@ export default function ReviewsSection({ roomId, reviews }: ReviewsSectionProps)
                 return (
                 <div key={review.id} className="flex gap-4">
                     <div className="shrink-0">
-                        <div className="h-10 w-10 rounded-full bg-indigo-100 flex items-center justify-center text-indigo-700 font-bold">
+                        <div className="h-10 w-10 rounded-full bg-[#0D2B55]/10 flex items-center justify-center text-[#0D2B55] font-bold">
                             {/* SI inconnu : on affiche l'icône User, SINON : la première lettre */}
                             {isUnknown ? <User className="h-5 w-5" /> : userName[0].toUpperCase()}
                         </div>
@@ -152,7 +152,7 @@ export default function ReviewsSection({ roomId, reviews }: ReviewsSectionProps)
                     name="comment" 
                     rows={3}
                     placeholder="Qu'avez-vous pensé de votre séjour ?"
-                    className="block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm p-3 border"
+                    className="block w-full rounded-md border-gray-300 shadow-sm focus:border-[#0D2B55] focus:ring-[#0D2B55] sm:text-sm p-3 border"
                     required
                 ></textarea>
             </div>
@@ -160,7 +160,7 @@ export default function ReviewsSection({ roomId, reviews }: ReviewsSectionProps)
             <button 
                 type="submit" 
                 disabled={isSubmitting || selectedRating === 0}
-                className="w-full sm:w-auto rounded-md bg-indigo-600 px-6 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 disabled:bg-gray-400 disabled:cursor-not-allowed transition-colors"
+                className="w-full sm:w-auto rounded-md bg-[#C9973A] px-6 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#B28634] disabled:bg-gray-400 disabled:cursor-not-allowed transition-colors"
             >
                 {isSubmitting ? 'Envoi...' : 'Publier mon avis'}
             </button>

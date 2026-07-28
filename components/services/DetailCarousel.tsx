@@ -36,13 +36,13 @@ export default function DetailCarousel({ images }: DetailCarouselProps) {
            <div className="flex gap-4">
              <button 
                 onClick={prevSlide}
-                className="p-3 rounded-full border border-gray-300 hover:bg-indigo-600 hover:text-white hover:border-indigo-600 transition-all"
+                className="p-3 rounded-full border border-gray-300 hover:bg-[#B28634] hover:text-white hover:border-[#0D2B55] transition-all"
              >
                 <ArrowLeft className="h-5 w-5" />
              </button>
              <button 
                 onClick={nextSlide}
-                className="p-3 rounded-full border border-gray-300 hover:bg-indigo-600 hover:text-white hover:border-indigo-600 transition-all"
+                className="p-3 rounded-full border border-gray-300 hover:bg-[#B28634] hover:text-white hover:border-[#0D2B55] transition-all"
              >
                 <ArrowRight className="h-5 w-5" />
              </button>

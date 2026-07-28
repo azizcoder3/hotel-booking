@@ -31,12 +31,12 @@ export default function AdminMessages({ messages }: { messages: Message[] }) {
             
             {/* Infos Expéditeur */}
             <div className="flex items-start gap-3 min-w-[200px]">
-              <div className="h-10 w-10 bg-indigo-50 rounded-full flex items-center justify-center text-indigo-600 shrink-0">
+              <div className="h-10 w-10 bg-[#0D2B55]/10 rounded-full flex items-center justify-center text-[#0D2B55] shrink-0">
                 <User className="h-5 w-5" />
               </div>
               <div>
                 <h3 className="font-bold text-gray-900">{msg.name}</h3>
-                <a href={`mailto:${msg.email}`} className="text-sm text-indigo-600 hover:underline">
+                <a href={`mailto:${msg.email}`} className="text-sm text-[#0D2B55] hover:underline">
                   {msg.email}
                 </a>
               </div>

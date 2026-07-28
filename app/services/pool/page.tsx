@@ -6,7 +6,7 @@ import DetailCarousel from '@/components/services/DetailCarousel' // <--- IMPORT
 import OtherServices from '@/components/services/OtherServices' // <--- IMPORT 2
 
 export const metadata = {
-  title: 'Piscine Infinity & Solarium - LuxeHotel',
+  title: 'Piscine Infinity & Solarium - Hôtel Brazzaville',
   description: 'Détendez-vous au bord de notre piscine chauffée avec vue panoramique.',
 }
 
@@ -105,7 +105,7 @@ export default function PoolPage() {
 
         {/* CTA */}
         <div className="text-center mt-12">
-            <Link href="/contact" className="text-indigo-600 font-semibold hover:text-indigo-500 hover:underline">
+            <Link href="/contact" className="text-[#0D2B55] font-semibold hover:text-[#C9973A] hover:underline">
                 Réserver une Cabana privée &rarr;
             </Link>
         </div>

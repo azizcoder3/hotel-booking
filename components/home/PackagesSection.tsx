@@ -89,7 +89,7 @@ export default function PackagesSection() {
         
         {/* En-tête de section */}
         <div className="text-center mb-16">
-          <span className="text-indigo-600 font-semibold tracking-wider uppercase text-sm">Offres Spéciales</span>
+          <span className="text-[#C9973A] font-semibold tracking-wider uppercase text-sm">Offres Spéciales</span>
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-2">Nos Forfaits Exclusifs</h2>
           <p className="mt-4 text-gray-600">Profitez de nos meilleures offres conçues pour rendre votre séjour unique.</p>
         </div>
@@ -103,7 +103,7 @@ export default function PackagesSection() {
               <div 
                 key={pack.id} 
                 className={`border rounded-2xl transition-all duration-300 overflow-hidden ${
-                  isOpen ? 'border-indigo-600 ring-1 ring-indigo-600 bg-gray-50' : 'border-gray-200 bg-white hover:border-indigo-300'
+                  isOpen ? 'border-[#C9973A] ring-1 ring-[#C9973A] bg-gray-50' : 'border-gray-200 bg-white hover:border-[#C9973A]/80'
                 }`}
               >
                 {/* Header du Pack (Bouton cliquable) */}
@@ -112,14 +112,14 @@ export default function PackagesSection() {
                   className="w-full flex items-center justify-between p-6 text-left focus:outline-none"
                 >
                   <div>
-                    <h3 className={`text-xl font-bold ${isOpen ? 'text-indigo-900' : 'text-gray-900'}`}>
+                    <h3 className={`text-xl font-bold ${isOpen ? 'text-[#0D2B55]' : 'text-gray-900'}`}>
                       {pack.title}
                     </h3>
                     <p className="text-sm text-gray-500 mt-1">{pack.subtitle}</p>
                   </div>
                   
                   {/* Icône Plus / Moins */}
-                  <div className={`p-2 rounded-full transition-colors ${isOpen ? 'bg-indigo-100 text-indigo-600' : 'bg-gray-100 text-gray-500'}`}>
+                  <div className={`p-2 rounded-full transition-colors ${isOpen ? 'bg-[#0D2B55]/10 text-[#C9973A]' : 'bg-gray-100 text-gray-500'}`}>
                     {isOpen ? <Minus className="w-5 h-5" /> : <Plus className="w-5 h-5" />}
                   </div>
                 </button>
@@ -147,7 +147,7 @@ export default function PackagesSection() {
                             <ul className="space-y-2">
                                 {pack.benefits.map((item, idx) => (
                                 <li key={idx} className="flex items-start gap-3 text-sm text-gray-600">
-                                    <Check className="w-5 h-5 text-green-500 shrink-0" />
+                                    <Check className="w-5 h-5 text-[#C9973A] shrink-0" />
                                     <span>{item}</span>
                                 </li>
                                 ))}
@@ -157,7 +157,7 @@ export default function PackagesSection() {
                         {/* Conditions */}
                         <div className="bg-white p-4 rounded-xl border border-gray-100 shadow-sm">
                             <h4 className="font-semibold text-gray-900 mb-3 flex items-center gap-2 text-sm">
-                                <AlertCircle className="w-4 h-4 text-amber-500" />
+                                <AlertCircle className="w-4 h-4 text-[#C9973A]" />
                                 Conditions & Validité
                             </h4>
                             <ul className="space-y-2">

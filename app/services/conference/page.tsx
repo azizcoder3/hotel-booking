@@ -6,7 +6,7 @@ import DetailCarousel from '@/components/services/DetailCarousel' // <--- IMPORT
 import OtherServices from '@/components/services/OtherServices' // <--- IMPORT 2
 
 export const metadata = {
-  title: 'Salles de Conférence - LuxeHotel',
+  title: 'Salles de Conférence - Hôtel Brazzaville',
   description: 'Espaces professionnels pour vos événements.',
 }
 
@@ -44,16 +44,16 @@ export default function ConferencePage() {
             </p>
             <ul className="space-y-4 mb-8">
               <li className="flex items-center gap-3 text-gray-700">
-                <Wifi className="h-5 w-5 text-indigo-600" /> Fibre optique dédiée sécurisée
+                <Wifi className="h-5 w-5 text-[#0D2B55]" /> Fibre optique dédiée sécurisée
               </li>
               <li className="flex items-center gap-3 text-gray-700">
-                <Projector className="h-5 w-5 text-indigo-600" /> Écrans 4K et système audio Bose
+                <Projector className="h-5 w-5 text-[#0D2B55]" /> Écrans 4K et système audio Bose
               </li>
               <li className="flex items-center gap-3 text-gray-700">
-                <Users className="h-5 w-5 text-indigo-600" /> Capacité jusqu&apos;à 200 personnes
+                <Users className="h-5 w-5 text-[#0D2B55]" /> Capacité jusqu&apos;à 200 personnes
               </li>
             </ul>
-            <Link href="/contact?subject=conference" className="inline-block bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-indigo-500 transition-colors">
+            <Link href="/contact?subject=conference" className="inline-block bg-[#C9973A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#B28634] transition-colors">
               Demander un devis
             </Link>
           </div>
@@ -63,14 +63,14 @@ export default function ConferencePage() {
             <div className="space-y-4">
                <div className="bg-white p-4 rounded-xl shadow-sm">
                   <div className="flex justify-between items-center mb-2">
-                    <span className="font-bold text-indigo-900">Demi-Journée</span>
+                    <span className="font-bold text-[#0D2B55]">Demi-Journée</span>
                     <span className="text-lg font-bold text-gray-900">55€ / pers</span>
                   </div>
                   <p className="text-sm text-gray-500">Location salle + 1 Pause café</p>
                </div>
-               <div className="bg-white p-4 rounded-xl shadow-sm border-l-4 border-indigo-600">
+               <div className="bg-white p-4 rounded-xl shadow-sm border-l-4 border-[#0D2B55]">
                   <div className="flex justify-between items-center mb-2">
-                    <span className="font-bold text-indigo-900">Journée Étude</span>
+                    <span className="font-bold text-[#0D2B55]">Journée Étude</span>
                     <span className="text-lg font-bold text-gray-900">85€ / pers</span>
                   </div>
                   <p className="text-sm text-gray-500">Location + 2 Pauses + Déjeuner</p>

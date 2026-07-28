@@ -35,7 +35,7 @@ export default function OtherServices({ currentServiceId }: OtherServicesProps) 
                    <h3 className="text-xl font-bold text-white">{service.title}</h3>
                 </div>
               </div>
-              <div className="flex items-center justify-between text-indigo-600 font-medium">
+              <div className="flex items-center justify-between text-[#0D2B55] font-medium">
                 <span>Explorer</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-2" />
               </div>

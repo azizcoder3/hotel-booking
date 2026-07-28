@@ -4,7 +4,7 @@
 // import { Clock, Utensils, Wine } from 'lucide-react'
 
 // export const metadata = {
-//   title: 'Restaurant Gastronomique - LuxeHotel',
+//   title: 'Restaurant Gastronomique - Hôtel Brazzaville',
 //   description: 'Une cuisine raffinée aux saveurs locales.',
 // }
 
@@ -35,16 +35,16 @@
 //               Nous privilégions les circuits courts et les produits de saison pour garantir une fraîcheur absolue dans votre assiette.
 //             </p>
 //             <div className="flex gap-6 mb-8">
-//               <div className="flex items-center gap-2 text-indigo-600">
+//               <div className="flex items-center gap-2 text-[#0D2B55]">
 //                 <Utensils className="h-5 w-5" />
 //                 <span className="font-medium">Menu Dégustation</span>
 //               </div>
-//               <div className="flex items-center gap-2 text-indigo-600">
+//               <div className="flex items-center gap-2 text-[#0D2B55]">
 //                 <Wine className="h-5 w-5" />
 //                 <span className="font-medium">Cave d&apos;exception</span>
 //               </div>
 //             </div>
-//             <Link href="/contact" className="inline-block bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-indigo-500 transition-colors">
+//             <Link href="/contact" className="inline-block bg-[#C9973A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#B28634] transition-colors">
 //               Réserver une table
 //             </Link>
 //           </div>
@@ -52,7 +52,7 @@
 //           {/* Horaires Card */}
 //           <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
 //             <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-//               <Clock className="h-5 w-5 text-indigo-600" /> Horaires d&apos;ouverture
+//               <Clock className="h-5 w-5 text-[#0D2B55]" /> Horaires d&apos;ouverture
 //             </h3>
 //             <ul className="space-y-4 text-gray-600">
 //               <li className="flex justify-between border-b pb-2">
@@ -83,7 +83,7 @@ import DetailCarousel from '@/components/services/DetailCarousel' // <--- IMPORT
 import OtherServices from '@/components/services/OtherServices' // <--- IMPORT 2
 
 export const metadata = {
-  title: 'Restaurant Gastronomique - LuxeHotel',
+  title: 'Restaurant Gastronomique - Hôtel Brazzaville',
   description: 'Une cuisine raffinée aux saveurs locales.',
 }
 
@@ -123,23 +123,23 @@ export default function RestaurantPage() {
               Nous privilégions les circuits courts et les produits de saison pour garantir une fraîcheur absolue dans votre assiette.
             </p>
             <div className="flex gap-6 mb-8">
-              <div className="flex items-center gap-2 text-indigo-600">
+              <div className="flex items-center gap-2 text-[#0D2B55]">
                 <Utensils className="h-5 w-5" />
                 <span className="font-medium">Menu Dégustation</span>
               </div>
-              <div className="flex items-center gap-2 text-indigo-600">
+              <div className="flex items-center gap-2 text-[#0D2B55]">
                 <Wine className="h-5 w-5" />
                 <span className="font-medium">Cave d&apos;exception</span>
               </div>
             </div>
-            <Link  href="/contact?subject=restaurant" className="inline-block bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold hover:bg-indigo-500 transition-colors">
+            <Link  href="/contact?subject=restaurant" className="inline-block bg-[#C9973A] text-white px-8 py-3 rounded-full font-semibold hover:bg-[#B28634] transition-colors">
               Réserver une table
             </Link>
           </div>
           
           <div className="bg-gray-50 p-8 rounded-2xl border border-gray-100">
             <h3 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-              <Clock className="h-5 w-5 text-indigo-600" /> Horaires d&apos;ouverture
+              <Clock className="h-5 w-5 text-[#0D2B55]" /> Horaires d&apos;ouverture
             </h3>
             <ul className="space-y-4 text-gray-600">
               <li className="flex justify-between border-b pb-2">

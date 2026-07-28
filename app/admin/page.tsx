@@ -54,7 +54,7 @@ export default async function AdminDashboard() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between mb-8">
           <h1 className="text-3xl font-bold text-gray-900">Administration Hôtel</h1>
-          <span className="bg-indigo-100 text-indigo-800 text-xs font-medium px-2.5 py-0.5 rounded border border-indigo-400">
+          <span className="bg-[#0D2B55]/10 text-[#0D2B55] text-xs font-medium px-2.5 py-0.5 rounded border border-[#0D2B55]/40">
             Mode Administrateur
           </span>
         </div>
@@ -166,7 +166,7 @@ export default async function AdminDashboard() {
 //                     {/* Client */}
 //                     <td className="px-6 py-4 whitespace-nowrap">
 //                       <div className="flex items-center">
-//                         <div className="shrink-0 h-10 w-10 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600">
+//                         <div className="shrink-0 h-10 w-10 bg-[#0D2B55]/10 rounded-full flex items-center justify-center text-[#0D2B55]">
 //                           <User className="h-5 w-5" />
 //                         </div>
 //                         <div className="ml-4">
@@ -230,7 +230,7 @@ export default async function AdminDashboard() {
 //                     <td className="px-6 py-4 whitespace-nowrap">
 //                        <div className="flex items-center gap-2">
 //                         <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
-//                           booking.payment_status === 'paid' ? 'bg-indigo-100 text-indigo-800' : 'bg-orange-100 text-orange-800'
+//                           booking.payment_status === 'paid' ? 'bg-[#0D2B55]/10 text-[#0D2B55]' : 'bg-orange-100 text-orange-800'
 //                         }`}>
 //                           {booking.payment_status === 'paid' ? 'Payé' : 'Sur place'}
 //                         </span>
@@ -241,7 +241,7 @@ export default async function AdminDashboard() {
 //                                 <input type="hidden" name="type" value="payment_status" />
 //                                 <input type="hidden" name="status" value="paid" /> {/* <--- C'EST CA QUI MANQUAIT ! */}
                                 
-//                                 <button type="submit" className="p-1 bg-indigo-50 text-indigo-600 rounded hover:bg-indigo-100 flex items-center gap-1 text-xs font-bold px-2 border border-indigo-200">
+//                                 <button type="submit" className="p-1 bg-[#0D2B55]/10 text-[#0D2B55] rounded hover:bg-[#0D2B55]/10 flex items-center gap-1 text-xs font-bold px-2 border border-[#0D2B55]/20">
 //                                     <DollarSign className="h-3 w-3" /> Encaisser
 //                                 </button>
 //                             </form>
@@ -315,7 +315,7 @@ export default async function AdminDashboard() {
 //       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
 //         <div className="flex items-center justify-between mb-8">
 //           <h1 className="text-3xl font-bold text-gray-900">Administration Hôtel</h1>
-//           <span className="bg-indigo-100 text-indigo-800 text-xs font-medium px-2.5 py-0.5 rounded border border-indigo-400">
+//           <span className="bg-[#0D2B55]/10 text-[#0D2B55] text-xs font-medium px-2.5 py-0.5 rounded border border-[#0D2B55]/40">
 //             Mode Administrateur
 //           </span>
 //         </div>

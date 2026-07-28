@@ -6,7 +6,7 @@ import DetailCarousel from '@/components/services/DetailCarousel' // <--- IMPORT
 import OtherServices from '@/components/services/OtherServices' // <--- IMPORT 2
 
 export const metadata = {
-  title: 'Mariages & Banquets - LuxeHotel',
+  title: 'Mariages & Banquets - Hôtel Brazzaville',
   description: 'Célébrez vos plus beaux moments avec nous.',
 }
 
@@ -32,7 +32,7 @@ export default function WeddingsPage() {
         />
         <div className="absolute inset-0 flex items-center justify-center text-center">
           <div>
-            <span className="block text-indigo-200 uppercase tracking-widest font-semibold mb-2">Moments inoubliables</span>
+            <span className="block text-[#C9973A] uppercase tracking-widest font-semibold mb-2">Moments inoubliables</span>
             <h1 className="text-5xl font-bold text-white tracking-tight">Mariages & Réceptions</h1>
           </div>
         </div>
@@ -71,10 +71,10 @@ export default function WeddingsPage() {
            </div>
         </div>
 
-        <div className="bg-indigo-900 rounded-3xl p-12 text-center text-white">
+        <div className="bg-[#0D2B55] rounded-3xl p-12 text-center text-white">
           <h2 className="text-3xl font-bold mb-4">Prêt à organiser votre événement ?</h2>
-          <p className="text-indigo-200 mb-8 max-w-2xl mx-auto">Contactez notre wedding planner pour une visite privée des lieux et un devis personnalisé.</p>
-          <Link href="/contact?subject=event" className="inline-block bg-white text-indigo-900 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+          <p className="text-[#C9973A] mb-8 max-w-2xl mx-auto">Contactez notre wedding planner pour une visite privée des lieux et un devis personnalisé.</p>
+          <Link href="/contact?subject=event" className="inline-block bg-white text-[#0D2B55] px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
             Contacter l&apos;équipe événementiel
           </Link>
         </div>

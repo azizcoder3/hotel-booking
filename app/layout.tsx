@@ -9,7 +9,7 @@ import { CurrencyProvider } from '@/components/providers/CurrencyContext'
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "LuxeHotel - Réservation de chambres",
+  title: "Hôtel Brazzaville - Réservation de chambres",
   description: "Réservez votre séjour de rêve dans notre hôtel de luxe.",
 };
 

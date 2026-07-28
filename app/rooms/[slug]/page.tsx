@@ -69,7 +69,7 @@ export default async function RoomDetailPage({
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         
         {/* Fil d'Ariane */}
-        <Link href="/rooms" className="inline-flex items-center text-sm font-medium text-gray-500 hover:text-indigo-600 mb-8 transition-colors">
+        <Link href="/rooms" className="inline-flex items-center text-sm font-medium text-gray-500 hover:text-[#C9973A] mb-8 transition-colors">
           <ArrowLeft className="mr-2 h-4 w-4" />
           Retour au catalogue
         </Link>
@@ -92,22 +92,22 @@ export default async function RoomDetailPage({
             {/* 2. PARAMÈTRES DE LA CHAMBRE (Design "Cards") */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
-                <Maximize className="h-6 w-6 text-indigo-500 mb-2" />
+                <Maximize className="h-6 w-6 text-[#0D2B55] mb-2" />
                 <span className="text-xs text-gray-400 uppercase font-bold tracking-wider">Surface</span>
                 <span className="font-semibold text-gray-900">{room.size_sqm} m²</span>
               </div>
               <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
-                <Users className="h-6 w-6 text-indigo-500 mb-2" />
+                <Users className="h-6 w-6 text-[#0D2B55] mb-2" />
                 <span className="text-xs text-gray-400 uppercase font-bold tracking-wider">Capacité</span>
                 <span className="font-semibold text-gray-900">{room.capacity} Pers.</span>
               </div>
               <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
-                <BedDouble className="h-6 w-6 text-indigo-500 mb-2" />
+                <BedDouble className="h-6 w-6 text-[#0D2B55] mb-2" />
                 <span className="text-xs text-gray-400 uppercase font-bold tracking-wider">Lits</span>
                 <span className="font-semibold text-gray-900">{room.beds} King Size</span>
               </div>
               <div className="bg-white p-4 rounded-xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
-                <Bath className="h-6 w-6 text-indigo-500 mb-2" />
+                <Bath className="h-6 w-6 text-[#0D2B55] mb-2" />
                 <span className="text-xs text-gray-400 uppercase font-bold tracking-wider">SDB</span>
                 <span className="font-semibold text-gray-900">{room.bathrooms} Privée</span>
               </div>
@@ -125,7 +125,7 @@ export default async function RoomDetailPage({
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
                 {room.amenities?.map((item: string, index: number) => (
                   <div key={index} className="flex items-center gap-3 text-gray-700">
-                    <span className="text-indigo-500">
+                    <span className="text-[#0D2B55]">
                         {getAmenityIcon(item)}
                     </span>
                     <span className="text-sm font-medium">{item}</span>
@@ -178,10 +178,10 @@ export default async function RoomDetailPage({
               />
               
               {/* Carte "Besoin d'aide ?" */}
-              <div className="rounded-xl bg-indigo-50 p-6 text-center border border-indigo-100">
-                 <p className="font-semibold text-indigo-900">Besoin d&apos;aide ?</p>
-                 <p className="text-xs text-indigo-600 mt-1 mb-3">Notre équipe est là 24/7</p>
-                 <a href="tel:+123456789" className="text-sm font-bold text-indigo-700 hover:underline">
+              <div className="rounded-xl bg-[#0D2B55]/10 p-6 text-center border border-[#0D2B55]/20">
+                 <p className="font-semibold text-[#0D2B55]">Besoin d&apos;aide ?</p>
+                 <p className="text-xs text-[#0D2B55] mt-1 mb-3">Notre équipe est là 24/7</p>
+                 <a href="tel:+123456789" className="text-sm font-bold text-[#0D2B55] hover:underline">
                     +33 1 23 45 67 89
                  </a>
               </div>

@@ -103,7 +103,7 @@ export default function ServicesSlider() {
           {/* Contenu Texte */}
           <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 sm:px-6 lg:px-8">
             <div className={`transition-all duration-700 delay-300 transform ${index === current ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-              <span className="block text-indigo-400 font-bold tracking-wider uppercase text-sm mb-2">
+              <span className="block text-[#C9973A] font-bold tracking-wider uppercase text-sm mb-2">
                 {slide.subtitle}
               </span>
               <h2 className="text-4xl md:text-6xl font-bold text-white mb-6">
@@ -114,7 +114,7 @@ export default function ServicesSlider() {
               </p>
               <Link
                 href={slide.link}
-                className="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-indigo-700 bg-white hover:bg-indigo-50 transition-colors shadow-lg"
+                className="inline-flex items-center px-8 py-3 border border-transparent text-base font-medium rounded-full text-[#0D2B55] bg-white hover:bg-[#0D2B55]/5 transition-colors shadow-lg"
               >
                 {slide.buttonText}
               </Link>

@@ -47,7 +47,7 @@ export default function AdminDashboardClient({
           onClick={() => setView('list')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-colors whitespace-nowrap ${
             view === 'list' 
-              ? 'bg-indigo-600 text-white' 
+              ? 'bg-[#C9973A] text-white' 
               : 'bg-white text-gray-600 hover:bg-gray-50 border border-gray-200'
           }`}
         >
@@ -58,7 +58,7 @@ export default function AdminDashboardClient({
           onClick={() => setView('calendar')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-colors whitespace-nowrap ${
             view === 'calendar' 
-              ? 'bg-indigo-600 text-white' 
+              ? 'bg-[#C9973A] text-white' 
               : 'bg-white text-gray-600 hover:bg-gray-50 border border-gray-200'
           }`}
         >
@@ -70,7 +70,7 @@ export default function AdminDashboardClient({
           onClick={() => setView('messages')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-colors whitespace-nowrap ${
             view === 'messages' 
-              ? 'bg-indigo-600 text-white' 
+              ? 'bg-[#C9973A] text-white' 
               : 'bg-white text-gray-600 hover:bg-gray-50 border border-gray-200'
           }`}
         >
@@ -110,14 +110,14 @@ export default function AdminDashboardClient({
                     {/* Client */}
                     <td className="px-6 py-4 whitespace-nowrap">
                       <div className="flex items-center">
-                        <div className="shrink-0 h-10 w-10 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600">
+                        <div className="shrink-0 h-10 w-10 bg-[#0D2B55]/10 rounded-full flex items-center justify-center text-[#0D2B55]">
                           <User className="h-5 w-5" />
                         </div>
                         <div className="ml-4">
                           <div className="text-sm font-medium text-gray-900">{booking.profiles?.full_name || 'Inconnu'}</div>
                           <div className="text-sm text-gray-500">{booking.profiles?.email}</div>
                           {booking.profiles?.phone && (
-                              <div className="text-xs text-indigo-600 mt-1 font-mono">
+                              <div className="text-xs text-[#0D2B55] mt-1 font-mono">
                                   📞 {booking.profiles.phone}
                               </div>
                           )}
@@ -172,7 +172,7 @@ export default function AdminDashboardClient({
                     <td className="px-6 py-4 whitespace-nowrap">
                        <div className="flex items-center gap-2">
                         <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
-                          booking.payment_status === 'paid' ? 'bg-indigo-100 text-indigo-800' : 'bg-orange-100 text-orange-800'
+                          booking.payment_status === 'paid' ? 'bg-[#0D2B55]/10 text-[#0D2B55]' : 'bg-orange-100 text-orange-800'
                         }`}>
                           {booking.payment_status === 'paid' ? 'Payé' : 'Sur place'}
                         </span>
@@ -182,7 +182,7 @@ export default function AdminDashboardClient({
                                 <input type="hidden" name="id" value={booking.id} />
                                 <input type="hidden" name="type" value="payment_status" />
                                 <input type="hidden" name="status" value="paid" />
-                                <button type="submit" className="p-1 bg-indigo-50 text-indigo-600 rounded hover:bg-indigo-100 flex items-center gap-1 text-xs font-bold px-2 border border-indigo-200">
+                                <button type="submit" className="p-1 bg-[#0D2B55]/10 text-[#0D2B55] rounded hover:bg-[#0D2B55]/10 flex items-center gap-1 text-xs font-bold px-2 border border-[#0D2B55]/20">
                                     <DollarSign className="h-3 w-3" /> Encaisser
                                 </button>
                             </form>
@@ -245,7 +245,7 @@ export default function AdminDashboardClient({
 //           onClick={() => setView('list')}
 //           className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-colors ${
 //             view === 'list' 
-//               ? 'bg-indigo-600 text-white' 
+//               ? 'bg-[#C9973A] text-white' 
 //               : 'bg-white text-gray-600 hover:bg-gray-50 border border-gray-200'
 //           }`}
 //         >
@@ -256,7 +256,7 @@ export default function AdminDashboardClient({
 //           onClick={() => setView('calendar')}
 //           className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-colors ${
 //             view === 'calendar' 
-//               ? 'bg-indigo-600 text-white' 
+//               ? 'bg-[#C9973A] text-white' 
 //               : 'bg-white text-gray-600 hover:bg-gray-50 border border-gray-200'
 //           }`}
 //         >
@@ -288,7 +288,7 @@ export default function AdminDashboardClient({
 //                     {/* Client */}
 //                     <td className="px-6 py-4 whitespace-nowrap">
 //                       <div className="flex items-center">
-//                         <div className="shrink-0 h-10 w-10 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600">
+//                         <div className="shrink-0 h-10 w-10 bg-[#0D2B55]/10 rounded-full flex items-center justify-center text-[#0D2B55]">
 //                           <User className="h-5 w-5" />
 //                         </div>
 //                         <div className="ml-4">
@@ -296,7 +296,7 @@ export default function AdminDashboardClient({
 //                           <div className="text-sm text-gray-500">{booking.profiles?.email}</div>
 //                           {/* --- AJOUT DU TÉLÉPHONE --- */}
 //                         {booking.profiles?.phone && (
-//                             <div className="text-xs text-indigo-600 mt-1 font-mono">
+//                             <div className="text-xs text-[#0D2B55] mt-1 font-mono">
 //                                 📞 {booking.profiles.phone}
 //                             </div>
 //                         )}
@@ -351,7 +351,7 @@ export default function AdminDashboardClient({
 //                     <td className="px-6 py-4 whitespace-nowrap">
 //                        <div className="flex items-center gap-2">
 //                         <span className={`px-2 py-1 text-xs font-semibold rounded-full ${
-//                           booking.payment_status === 'paid' ? 'bg-indigo-100 text-indigo-800' : 'bg-orange-100 text-orange-800'
+//                           booking.payment_status === 'paid' ? 'bg-[#0D2B55]/10 text-[#0D2B55]' : 'bg-orange-100 text-orange-800'
 //                         }`}>
 //                           {booking.payment_status === 'paid' ? 'Payé' : 'Sur place'}
 //                         </span>
@@ -361,7 +361,7 @@ export default function AdminDashboardClient({
 //                                 <input type="hidden" name="id" value={booking.id} />
 //                                 <input type="hidden" name="type" value="payment_status" />
 //                                 <input type="hidden" name="status" value="paid" />
-//                                 <button type="submit" className="p-1 bg-indigo-50 text-indigo-600 rounded hover:bg-indigo-100 flex items-center gap-1 text-xs font-bold px-2 border border-indigo-200">
+//                                 <button type="submit" className="p-1 bg-[#0D2B55]/10 text-[#0D2B55] rounded hover:bg-[#0D2B55]/10 flex items-center gap-1 text-xs font-bold px-2 border border-[#0D2B55]/20">
 //                                     <DollarSign className="h-3 w-3" /> Encaisser
 //                                 </button>
 //                             </form>

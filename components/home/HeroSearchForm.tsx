@@ -34,7 +34,7 @@ export default function HeroSearchForm() {
           <div className="flex-1 px-4 py-2 border-b sm:border-b-0 sm:border-r border-gray-100">
             <label className="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Arrivée</label>
             <div className="flex items-center gap-2">
-              <Calendar className="h-4 w-4 text-indigo-500" />
+              <Calendar className="h-4 w-4 text-[#0D2B55]" />
               <DatePicker
                 selected={startDate}
                 onChange={(date) => setStartDate(date)}
@@ -51,7 +51,7 @@ export default function HeroSearchForm() {
           <div className="flex-1 px-4 py-2">
             <label className="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Départ</label>
             <div className="flex items-center gap-2">
-              <Calendar className="h-4 w-4 text-indigo-500" />
+              <Calendar className="h-4 w-4 text-[#0D2B55]" />
               <DatePicker
                 selected={endDate}
                 onChange={(date) => setEndDate(date)}
@@ -73,7 +73,7 @@ export default function HeroSearchForm() {
           <div className="flex-1 px-4 py-2 border-r border-gray-100">
             <label className="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Adultes</label>
             <div className="flex items-center gap-2">
-              <Users className="h-4 w-4 text-indigo-500" />
+              <Users className="h-4 w-4 text-[#C9973A]" />
               <select 
                 value={adults}
                 onChange={(e) => setAdults(Number(e.target.value))}
@@ -88,7 +88,7 @@ export default function HeroSearchForm() {
           <div className="flex-1 px-4 py-2">
             <label className="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-1">Enfants</label>
             <div className="flex items-center gap-2">
-              <Baby className="h-4 w-4 text-indigo-500" />
+              <Baby className="h-4 w-4 text-[#C9973A]" />
               <select 
                 value={children}
                 onChange={(e) => setChildren(Number(e.target.value))}
@@ -104,10 +104,10 @@ export default function HeroSearchForm() {
       <div className="w-full md:w-auto p-2">
         <button 
           onClick={handleSearch}
-          className="w-full md:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-4 px-8 rounded-md transition-colors flex items-center justify-center gap-2 shadow-md"
+          className="w-full md:w-auto bg-[#C9973A] hover:bg-[#B28634] text-white font-bold py-4 px-8 rounded-md transition-colors flex items-center justify-center gap-2 shadow-md"
         >
           <Search className="h-5 w-5" />
-          <span className="uppercase text-sm tracking-wide">Vérifier</span>
+          <span className="uppercase text-sm tracking-wide">Voir les disponibilités</span>
         </button>
       </div>
 

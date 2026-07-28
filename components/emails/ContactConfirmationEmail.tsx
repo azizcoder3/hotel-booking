@@ -27,7 +27,7 @@ export const ContactConfirmationEmail = ({
 }: ContactConfirmationEmailProps) => (
   <Html>
     <Head />
-    <Preview>Nous avons bien reçu votre demande - LuxeHotel</Preview>
+    <Preview>Nous avons bien reçu votre demande - Hôtel Brazzaville</Preview>
     <Body style={main}>
       <Container style={container}>
         
@@ -37,7 +37,7 @@ export const ContactConfirmationEmail = ({
             src={`${baseUrl}/logo.png`}
             width="220"
             height="auto"
-            alt="LuxeHotel"
+            alt="Hôtel Brazzaville"
             style={logoImage}
           />
         </Section>
@@ -49,7 +49,7 @@ export const ContactConfirmationEmail = ({
         </Text>
         
         <Text style={text}>
-          Merci d&apos;avoir contacté l&apos;équipe de LuxeHotel. Nous avons bien pris en compte votre demande concernant :
+          Merci d&apos;avoir contacté l&apos;équipe de Hôtel Brazzaville. Nous avons bien pris en compte votre demande concernant :
         </Text>
 
         <Section style={highlightBox}>
@@ -68,7 +68,7 @@ export const ContactConfirmationEmail = ({
         <Hr style={hr} />
         
         <Text style={footer}>
-          LuxeHotel Service Client<br />
+          Hôtel Brazzaville Service Client<br />
           +33 1 23 45 67 89
         </Text>
       </Container>
@@ -125,7 +125,7 @@ const text = {
 };
 
 const highlightBox = {
-  backgroundColor: "#e0e7ff", // Indigo très clair
+  backgroundColor: "#0D2B55", // #0D2B55 très clair
   padding: "15px",
   margin: "20px",
   borderRadius: "8px",
@@ -133,7 +133,7 @@ const highlightBox = {
 };
 
 const subjectText = {
-  color: "#4338ca", // Indigo foncé
+  color: "#0D2B55", // #0D2B55 foncé
   fontSize: "18px",
   fontWeight: "bold",
   margin: 0,

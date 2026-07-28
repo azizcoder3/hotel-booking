@@ -61,16 +61,16 @@ export default function ContactPage() {
 
               <dl className="mt-10 space-y-8 text-base leading-7 text-gray-600">
                 <div className="flex gap-x-4">
-                  <dt className="flex-none"><MapPin className="h-7 w-6 text-indigo-600" /></dt>
-                  <dd>1191 NW 60e rue<br />Miami, Floride (FL), 33127</dd>
+                  <dt className="flex-none"><MapPin className="h-7 w-6 text-[#0D2B55]" /></dt>
+                  <dd>Lot 123, Avenue de la Paix<br />Brazzaville, République du Congo</dd>
                 </div>
                 <div className="flex gap-x-4">
-                  <dt className="flex-none"><Phone className="h-7 w-6 text-indigo-600" /></dt>
+                  <dt className="flex-none"><Phone className="h-7 w-6 text-[#0D2B55]" /></dt>
                   <dd><strong>Hôtel :</strong> +1 (480) - 624 - 5200</dd>
                 </div>
                 <div className="flex gap-x-4">
-                  <dt className="flex-none"><Mail className="h-7 w-6 text-indigo-600" /></dt>
-                  <dd>info@luxehotel.com</dd>
+                  <dt className="flex-none"><Mail className="h-7 w-6 text-[#0D2B55]" /></dt>
+                  <dd>contact@hotelbrazzaville.cg</dd>
                 </div>
               </dl>
             </div>
@@ -88,7 +88,7 @@ export default function ContactPage() {
                         <p className="mt-2 text-gray-600">
                             Merci de nous avoir contactés. Vous allez recevoir un email de confirmation d&apos;ici quelques instants.
                         </p>
-                        <button onClick={() => setIsSent(false)} className="mt-6 text-indigo-600 hover:text-indigo-500 text-sm font-semibold">
+                        <button onClick={() => setIsSent(false)} className="mt-6 text-[#0D2B55] hover:text-[#C9973A] text-sm font-semibold">
                             Envoyer un autre message
                         </button>
                     </div>
@@ -99,18 +99,18 @@ export default function ContactPage() {
                         <form action={handleSubmit} className="space-y-4">
                             <div>
                                 <label htmlFor="name" className="block text-sm font-medium leading-6 text-gray-900">Nom complet</label>
-                                <input type="text" name="name" id="name" required className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" placeholder="Votre nom" />
+                                <input type="text" name="name" id="name" required className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6" placeholder="Votre nom" />
                             </div>
                             
                             <div>
                                 <label htmlFor="email" className="block text-sm font-medium leading-6 text-gray-900">Email</label>
-                                <input type="email" name="email" id="email" required className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" placeholder="vous@exemple.com" />
+                                <input type="email" name="email" id="email" required className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6" placeholder="vous@exemple.com" />
                             </div>
 
                             {/* Sélecteur de Sujet */}
                             <div>
                                 <label htmlFor="subject" className="block text-sm font-medium leading-6 text-gray-900">Sujet de la demande</label>
-                                <select id="subject" name="subject" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6">
+                                <select id="subject" name="subject" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6">
                                     <option>Renseignement général</option>
                                     <option>🍽️ Réservation Restaurant</option>
                                     <option>🎉 Privatisation / Salle de Fête</option>
@@ -121,13 +121,13 @@ export default function ContactPage() {
 
                             <div>
                                 <label htmlFor="message" className="block text-sm font-medium leading-6 text-gray-900">Message</label>
-                                <textarea name="message" id="message" rows={4} required className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" placeholder="Détaillez votre demande (date, nombre de personnes, etc.)"></textarea>
+                                <textarea name="message" id="message" rows={4} required className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6" placeholder="Détaillez votre demande (date, nombre de personnes, etc.)"></textarea>
                             </div>
 
                             <button 
                                 type="submit" 
                                 disabled={isLoading}
-                                className="block w-full rounded-md bg-indigo-600 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 disabled:bg-gray-400 transition-colors"
+                                className="block w-full rounded-md bg-[#C9973A] px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-[#B28634] disabled:bg-gray-400 transition-colors"
                             >
                                 {isLoading ? 'Envoi en cours...' : 'Envoyer le message'}
                             </button>
@@ -196,14 +196,14 @@ export default function ContactPage() {
 //                 <div className="flex gap-x-4">
 //                   <dt className="flex-none">
 //                     <span className="sr-only">Adresse</span>
-//                     <MapPin className="h-7 w-6 text-indigo-600" aria-hidden="true" />
+//                     <MapPin className="h-7 w-6 text-[#0D2B55]" aria-hidden="true" />
 //                   </dt>
 //                   <dd>1191 NW 60e rue, Miami, FL 33127, USA</dd>
 //                 </div>
 //                 <div className="flex gap-x-4">
 //                   <dt className="flex-none">
 //                     <span className="sr-only">Téléphone</span>
-//                     <Phone className="h-7 w-6 text-indigo-600" aria-hidden="true" />
+//                     <Phone className="h-7 w-6 text-[#0D2B55]" aria-hidden="true" />
 //                   </dt>
 //                   <dd>
 //                     <p>Hôtel : +1 (480) 624-5200</p>
@@ -213,10 +213,10 @@ export default function ContactPage() {
 //                 <div className="flex gap-x-4">
 //                   <dt className="flex-none">
 //                     <span className="sr-only">Email</span>
-//                     <Mail className="h-7 w-6 text-indigo-600" aria-hidden="true" />
+//                     <Mail className="h-7 w-6 text-[#0D2B55]" aria-hidden="true" />
 //                   </dt>
 //                   <dd>
-//                     <a href="mailto:vitalgapene@gmail.com" className="hover:text-indigo-600">info@luxehotel.com</a>
+//                     <a href="mailto:contact@hotelbrazzaville.cg" className="hover:text-[#C9973A]">contact@hotelbrazzaville.cg</a>
 //                   </dd>
 //                 </div>
 //               </dl>
@@ -234,7 +234,7 @@ export default function ContactPage() {
 //                           id="subject" 
 //                           name="subject" 
 //                           defaultValue={defaultSubject}
-//                           className="mt-2 block w-full rounded-md border-0 py-2 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"
+//                           className="mt-2 block w-full rounded-md border-0 py-2 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6"
 //                         >
 //                           <option value="general">Renseignement général</option>
 //                           <option value="restaurant">🍽️ Réservation Restaurant</option>
@@ -247,17 +247,17 @@ export default function ContactPage() {
 //                     <div className="grid grid-cols-2 gap-4">
 //                       <div>
 //                           <label htmlFor="name" className="block text-sm font-medium leading-6 text-gray-900">Nom</label>
-//                           <input type="text" name="name" id="name" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+//                           <input type="text" name="name" id="name" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6" />
 //                       </div>
 //                       <div>
 //                           <label htmlFor="phone" className="block text-sm font-medium leading-6 text-gray-900">Téléphone</label>
-//                           <input type="tel" name="phone" id="phone" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+//                           <input type="tel" name="phone" id="phone" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6" />
 //                       </div>
 //                     </div>
 
 //                     <div>
 //                         <label htmlFor="email" className="block text-sm font-medium leading-6 text-gray-900">Email</label>
-//                         <input type="email" name="email" id="email" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6" />
+//                         <input type="email" name="email" id="email" className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6" />
 //                     </div>
 
 //                     <div>
@@ -267,10 +267,10 @@ export default function ContactPage() {
 //                            defaultSubject === 'conference' ? 'Date, nombre de participants et besoins :' : 
 //                            'Votre message :'}
 //                         </label>
-//                         <textarea name="message" id="message" rows={4} className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-indigo-600 sm:text-sm sm:leading-6"></textarea>
+//                         <textarea name="message" id="message" rows={4} className="mt-2 block w-full rounded-md border-0 py-1.5 px-3 text-gray-900 shadow-sm ring-1 ring-inset ring-gray-300 focus:ring-2 focus:ring-inset focus:ring-[#0D2B55] sm:text-sm sm:leading-6"></textarea>
 //                     </div>
 
-//                     <button type="submit" className="block w-full rounded-md bg-indigo-600 px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-indigo-500 transition-colors">
+//                     <button type="submit" className="block w-full rounded-md bg-[#C9973A] px-3.5 py-2.5 text-center text-sm font-semibold text-white shadow-sm hover:bg-[#B28634] transition-colors">
 //                         Envoyer la demande
 //                     </button>
 //                 </form>

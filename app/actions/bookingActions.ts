@@ -155,14 +155,14 @@ export async function createBooking(formData: FormData) {
 
     const customerEmail = user.email
     const customerName = profile?.full_name || "Cher Client"
-    const roomName = room?.name || "Chambre LuxeHotel"
+    const roomName = room?.name || "Chambre Hôtel Brazzaville"
 
     // b. Envoi via Resend
     if (customerEmail) {
       await resend.emails.send({
-        from: 'LuxeHotel <onboarding@resend.dev>', // Email par défaut obligatoire en test
+        from: 'Hôtel Brazzaville <onboarding@resend.dev>', // Email par défaut obligatoire en test
         to: [customerEmail], // Envoi à l'email du client (doit être le tien en mode test !)
-        subject: 'Confirmation de votre réservation - LuxeHotel',
+        subject: 'Confirmation de votre réservation - Hôtel Brazzaville',
         react: BookingConfirmationEmail({
           customerName: customerName,
           roomName: roomName,

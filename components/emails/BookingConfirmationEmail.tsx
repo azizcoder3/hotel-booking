@@ -35,7 +35,7 @@ export const BookingConfirmationEmail = ({
 }: BookingConfirmationEmailProps) => (
   <Html>
     <Head />
-    <Preview>Votre réservation chez LuxeHotel est confirmée !</Preview>
+    <Preview>Votre réservation chez Hôtel Brazzaville est confirmée !</Preview>
     <Body style={main}>
       <Container style={container}>
         
@@ -45,7 +45,7 @@ export const BookingConfirmationEmail = ({
             src={`${baseUrl}/logo.png`} // Cela va chercher public/logo.png
             width="220"
             height="auto"
-            alt="LuxeHotel"
+            alt="Hôtel Brazzaville"
             style={logoImage}
           />
         </Section>
@@ -76,7 +76,7 @@ export const BookingConfirmationEmail = ({
         <Hr style={hr} />
         
         <Text style={footer}>
-          LuxeHotel - 123 Avenue des Champs-Élysées, Paris<br />
+          Hôtel Brazzaville - Avenue de la Paix, Brazzaville, République du Congo<br />
           Ceci est un email automatique.
         </Text>
       </Container>
